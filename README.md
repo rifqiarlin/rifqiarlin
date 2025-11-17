@@ -34,7 +34,6 @@ Graduate in Animal Husbandry with strong interest in data science, driven by a p
 ---
 
 ## Projects
-> Contoh project — ganti dengan project nyata yang sudah kamu buat (sertakan link ke repo)
 
 ### 1. Project 
 - Deskripsi: Analisis eksplorasi data pada dataset *XYZ* untuk menemukan insight perilaku pengguna.
